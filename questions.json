@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "question": "Which CODM operator skill fires explosive arrows?",
+    "answer": "Sparrow",
+    "category": "Operator Skill",
+    "difficulty": "Medium",
+    "hint1": "It rewards accuracy.",
+    "hint2": "It uses a bow.",
+    "hint3": "The name is also a bird."
+  },
+  {
+    "id": 2,
+    "question": "Which tactical equipment creates a cloud that blocks vision?",
+    "answer": "Smoke Grenade",
+    "category": "Tactical",
+    "difficulty": "Easy",
+    "hint1": "It is not lethal.",
+    "hint2": "It helps with cover.",
+    "hint3": "It fills the area with smoke."
+  }
+]
